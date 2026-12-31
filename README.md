@@ -1,6 +1,6 @@
 # Banco de Dados MySQL
 
-Projeto de estudante de **Estevão Freitas**, Técnico em Informática pela ETEC.
+Projeto feito na ETEC por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
 
 ## O que tem aqui
 
@@ -12,7 +12,7 @@ Projeto de estudante de **Estevão Freitas**, Técnico em Informática pela ETEC
 2. Execute um bloco por vez: primeiro `CREATE DATABASE`, depois `CREATE TABLE`.
 3. Rode o `INSERT` e confira com `SELECT * FROM alunos;`.
 4. Teste o filtro com `WHERE` e mude o texto da busca.
-5. Adicione um aluno novo com seu nome e consulte de novo.
+5. Adicione um registro novo e consulte de novo.
 
 ## Conceitos
 
