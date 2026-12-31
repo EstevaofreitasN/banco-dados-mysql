@@ -1,21 +1,22 @@
 # Banco de Dados MySQL
 
-Projeto feito na ETEC por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
+Projeto de banco de dados relacional desenvolvido por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
 
-## O que tem aqui
+## Tecnologias
 
-- `schema.sql` — cria o banco `escola`, a tabela `alunos`, insere exemplos e faz consultas
+MySQL e SQL.
 
-## Como recriar aprendendo
+## Estrutura
 
-1. Abra o MySQL Workbench (ou outro cliente MySQL).
-2. Execute um bloco por vez: primeiro `CREATE DATABASE`, depois `CREATE TABLE`.
-3. Rode o `INSERT` e confira com `SELECT * FROM alunos;`.
-4. Teste o filtro com `WHERE` e mude o texto da busca.
-5. Adicione um registro novo e consulte de novo.
+- `schema.sql` — criação do banco `escola`, tabela `alunos`, inserção de registros e consultas
 
-## Conceitos
+## Execução
 
-- `PRIMARY KEY` identifica cada linha
-- `AUTO_INCREMENT` gera o id sozinho
-- `INSERT` adiciona, `SELECT` consulta
+Executar `schema.sql` em um cliente MySQL, como o MySQL Workbench.
+
+## Funcionamento
+
+1. `CREATE DATABASE` cria o banco de dados.
+2. `CREATE TABLE` define a tabela com chave primária e `AUTO_INCREMENT`.
+3. `INSERT` adiciona registros.
+4. `SELECT` consulta os dados, incluindo filtro com `WHERE` e `LIKE`.
